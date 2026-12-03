@@ -426,3 +426,24 @@ footer small {
         font-size: 1.5rem
     }
 }
+
+.txt ul {
+    margin: 0 0 1.1em;
+    padding-right: 1.4em
+}
+
+.txt li {
+    margin-bottom: .3em
+}
+
+figure img {
+    max-height: 460px;
+    object-fit: contain;
+    background: var(--mist)
+}
+
+.txt a {
+    color: var(--n5);
+    text-decoration: underline;
+    text-underline-offset: 3px
+}
